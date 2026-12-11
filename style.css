@@ -1,0 +1,25 @@
+* { box-sizing: border-box; }
+:root { color-scheme: light; font-family: Inter, ui-sans-serif, system-ui, sans-serif; color: #25352d; background: #f4f7f2; }
+body { margin: 0; }
+.page { width: min(1120px, calc(100% - 32px)); margin: 36px auto; }
+header { text-align: center; margin-bottom: 24px; }
+header h1 { margin: 6px 0; font-size: clamp(2rem, 5vw, 3rem); color: #24563d; }
+header p { margin: 6px 0; color: #64756a; }
+.eyebrow { text-transform: uppercase; letter-spacing: .12em; font-size: .75rem; font-weight: 700; }
+.layout { display: grid; grid-template-columns: minmax(0, 2fr) minmax(250px, .85fr); gap: 20px; align-items: start; }
+.game-panel, .side-panel { background: white; border: 1px solid #e1e9e1; border-radius: 18px; padding: 16px; box-shadow: 0 8px 28px #23452a0b; }
+canvas { display: block; width: 100%; height: auto; border-radius: 12px; background: #dff1fa; }
+.controls { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 14px; }
+button { border: 0; border-radius: 10px; padding: 11px 16px; background: #28744b; color: white; font-weight: 700; cursor: pointer; }
+button.secondary { background: #eaf1eb; color: #31533d; }
+button:disabled { opacity: .55; cursor: wait; }
+.status { min-height: 1.4em; color: #52685a; font-size: .9rem; }
+.camera-frame { position: relative; background: #17231d; border-radius: 12px; overflow: hidden; }
+video { width: 100%; display: block; transform: scaleX(-1); min-height: 170px; object-fit: cover; }
+.camera-label { position: absolute; left: 10px; bottom: 10px; color: white; font-size: .75rem; background: #0008; padding: 5px 8px; border-radius: 6px; }
+.instructions { padding: 8px 2px 0; }
+.instructions h2 { font-size: 1.1rem; color: #24563d; }
+.instructions li { margin: 9px 0; line-height: 1.4; }
+#gesture, #score { background: #f1f6f1; padding: 9px 10px; border-radius: 8px; font-size: .9rem; }
+footer { text-align: center; color: #758278; font-size: .8rem; margin: 18px 0; }
+@media (max-width: 760px) { .layout { grid-template-columns: 1fr; } .page { margin-top: 20px; } }

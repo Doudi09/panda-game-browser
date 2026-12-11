@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Panda Run — Hand Gesture Game</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.22.0/dist/tf.min.js"></script>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <p class="eyebrow">A browser-based computer vision game</p>
+      <h1>🐼 Panda Run</h1>
+      <p>Control the panda using hand gestures. No keyboard required.</p>
+    </header>
+
+    <section class="layout">
+      <div class="game-panel">
+        <canvas id="game" width="720" height="360" aria-label="Panda Run game"></canvas>
+        <div class="controls">
+          <button id="startCamera">Enable camera &amp; start</button>
+          <button id="restart" class="secondary">Restart game</button>
+        </div>
+        <p id="status" class="status">Load the models, then enable your camera.</p>
+      </div>
+      <aside class="side-panel">
+        <div class="camera-frame">
+          <video id="webcam" autoplay playsinline muted></video>
+          <div class="camera-label">Camera preview</div>
+        </div>
+        <div class="instructions">
+          <h2>How to play</h2>
+          <ul>
+            <li>✋ <b>Open palm</b> — jump over bamboo.</li>
+            <li>✊ <b>Fist</b> — duck under bees.</li>
+            <li>Other gestures — keep running.</li>
+            <li>Keep one hand visible, about 40–60 cm from the camera.</li>
+          </ul>
+          <p id="gesture">Gesture: waiting…</p>
+          <p id="score">Score: 0 · Lives: 5</p>
+        </div>
+      </aside>
+    </section>
+    <footer>Runs locally in your browser. Camera frames are not uploaded to a server.</footer>
+  </main>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
